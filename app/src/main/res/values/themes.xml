@@ -1,9 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Evidencia" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Theme.MyApp" parent="Theme.Material3.DayNight">
+
+        <item name="colorPrimary">@color/primary_medium</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/background_light</item>
+
+
+        <item name="colorSecondary">@color/secondary_dark</item>
+        <item name="colorSecondaryVariant">@color/secondary_darker</item>
+        <item name="colorOnSecondary">@color/background_light</item>
+
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorSurface">@color/accent_gray_light</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+
+        <item name="colorError">@color/primary_light</item>
+        <item name="colorOnError">@color/text_dark</item>
+
+        <item name="android:fontFamily">@font/lato_black.ttf</item>
+        <item name="fontFamily">@font/lato_black.ttf</item>
+
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
     </style>
 
-    <style name="Theme.Evidencia" parent="Base.Theme.Evidencia" />
+    <style name="ButtonAlert" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary_light</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:fontFamily">@font/lato_black.ttf</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Estilo para listas (ej. RecyclerView) con colores de acento -->
+    <style name="ListItem" parent="Widget.Material3.TextView">
+        <item name="android:background">@color/accent_gray_medium</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:fontFamily">@font/lato_black.ttf</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="NotificationAlert" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/primary_dark</item>
+        <item name="android:textColor">@color/background_light</item>
+        <item name="android:fontFamily">@font/lato_black.ttf</item>
+        <item name="actionTextColor">@color/primary_light</item>  <!-- Acción en azul claro -->
+    </style>
+
+    <style name="TextItalic" parent="Widget.Material3.TextView">
+        <item name="android:fontFamily">@font/lato_blackitalic.ttf</item>
+        <item name="android:textStyle">italic</item>
+    </style>
 </resources>
